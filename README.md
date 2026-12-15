@@ -70,38 +70,38 @@
 <div align="center">
 
 <p>
-  <img src="https://img.shields.io/badge/-TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00ff9c" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/-Python-0d1117?style=for-the-badge&logo=python&logoColor=00ff9c" alt="Python" />
-  <img src="https://img.shields.io/badge/-Solidity-0d1117?style=for-the-badge&logo=solidity&logoColor=00ff9c" alt="Solidity" />
-  <img src="https://img.shields.io/badge/-Rust-0d1117?style=for-the-badge&logo=rust&logoColor=00ff9c" alt="Rust" />
-  <img src="https://img.shields.io/badge/-Kotlin-0d1117?style=for-the-badge&logo=kotlin&logoColor=00ff9c" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/-JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00ff9c" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/-TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/-Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/-Solidity-0d1117?style=for-the-badge&logo=solidity&logoColor=C0C0C0" alt="Solidity" />
+  <img src="https://img.shields.io/badge/-Rust-0d1117?style=for-the-badge&logo=rust&logoColor=F74C00" alt="Rust" />
+  <img src="https://img.shields.io/badge/-Kotlin-0d1117?style=for-the-badge&logo=kotlin&logoColor=A97BFF" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/-JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/-Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=00ff9c" alt="Next.js" />
-  <img src="https://img.shields.io/badge/-React-0d1117?style=for-the-badge&logo=react&logoColor=00ff9c" alt="React" />
-  <img src="https://img.shields.io/badge/-Svelte-0d1117?style=for-the-badge&logo=svelte&logoColor=00ff9c" alt="Svelte" />
-  <img src="https://img.shields.io/badge/-Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=00ff9c" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/-FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=00ff9c" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/-Fastify-0d1117?style=for-the-badge&logo=fastify&logoColor=00ff9c" alt="Fastify" />
-  <img src="https://img.shields.io/badge/-Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=00ff9c" alt="Playwright" />
+  <img src="https://img.shields.io/badge/-Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/-React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/-Svelte-0d1117?style=for-the-badge&logo=svelte&logoColor=FF3E00" alt="Svelte" />
+  <img src="https://img.shields.io/badge/-Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/-FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=05998B" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/-Fastify-0d1117?style=for-the-badge&logo=fastify&logoColor=FFFFFF" alt="Fastify" />
+  <img src="https://img.shields.io/badge/-Playwright-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTEiIGZpbGw9IiMyRUFEMzMiLz48cGF0aCBkPSJNOS41IDcuNXY5bDctNC41eiIgZmlsbD0iIzBkMTExNyIvPjwvc3ZnPg%3D%3D" alt="Playwright" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/-Ethereum-0d1117?style=for-the-badge&logo=ethereum&logoColor=00ff9c" alt="Ethereum" />
-  <img src="https://img.shields.io/badge/-BNB_Chain-0d1117?style=for-the-badge&logo=binance&logoColor=00ff9c" alt="BNB Chain" />
-  <img src="https://img.shields.io/badge/-Foundry-0d1117?style=for-the-badge&logo=ethereum&logoColor=00ff9c" alt="Foundry" />
-  <img src="https://img.shields.io/badge/-Hardhat-0d1117?style=for-the-badge&logo=hardhat&logoColor=00ff9c" alt="Hardhat" />
-  <img src="https://img.shields.io/badge/-Circom_ZK-0d1117?style=for-the-badge&logo=zcash&logoColor=00ff9c" alt="Circom ZK" />
-  <img src="https://img.shields.io/badge/-libsodium_E2EE-0d1117?style=for-the-badge&logo=letsencrypt&logoColor=00ff9c" alt="libsodium E2EE" />
+  <img src="https://img.shields.io/badge/-Ethereum-0d1117?style=for-the-badge&logo=ethereum&logoColor=8C8CFF" alt="Ethereum" />
+  <img src="https://img.shields.io/badge/-BNB_Chain-0d1117?style=for-the-badge&logo=binance&logoColor=F0B90B" alt="BNB Chain" />
+  <img src="https://img.shields.io/badge/-Foundry-0d1117?style=for-the-badge&logo=ethereum&logoColor=FF6A33" alt="Foundry" />
+  <img src="https://img.shields.io/badge/-Hardhat-0d1117?style=for-the-badge&logo=ethereum&logoColor=FFF100" alt="Hardhat" />
+  <img src="https://img.shields.io/badge/-Circom_ZK-0d1117?style=for-the-badge&logo=zcash&logoColor=F4B728" alt="Circom ZK" />
+  <img src="https://img.shields.io/badge/-libsodium_E2EE-0d1117?style=for-the-badge&logo=letsencrypt&logoColor=FFA400" alt="libsodium E2EE" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/-Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=00ff9c" alt="Supabase" />
-  <img src="https://img.shields.io/badge/-PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=00ff9c" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/-SQLite_%2F_Turso-0d1117?style=for-the-badge&logo=sqlite&logoColor=00ff9c" alt="SQLite / Turso" />
-  <img src="https://img.shields.io/badge/-ONNX_%2F_YOLO-0d1117?style=for-the-badge&logo=onnx&logoColor=00ff9c" alt="ONNX / YOLO" />
-  <img src="https://img.shields.io/badge/-Docker-0d1117?style=for-the-badge&logo=docker&logoColor=00ff9c" alt="Docker" />
-  <img src="https://img.shields.io/badge/-Cloudflare_Workers-0d1117?style=for-the-badge&logo=cloudflare&logoColor=00ff9c" alt="Cloudflare Workers" />
-  <img src="https://img.shields.io/badge/-Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=00ff9c" alt="Vercel" />
+  <img src="https://img.shields.io/badge/-Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/-PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=6E9FFF" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/-SQLite_%2F_Turso-0d1117?style=for-the-badge&logo=sqlite&logoColor=44A8E0" alt="SQLite / Turso" />
+  <img src="https://img.shields.io/badge/-ONNX_%2F_YOLO-0d1117?style=for-the-badge&logo=onnx&logoColor=B0C4FF" alt="ONNX / YOLO" />
+  <img src="https://img.shields.io/badge/-Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/-Cloudflare_Workers-0d1117?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/-Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
 </p>
 
 </div>
