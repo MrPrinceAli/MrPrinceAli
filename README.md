@@ -41,9 +41,10 @@
 </p>
 
 <p align="center">
-  <b>Full-stack builder from Jakarta, shipping where AI, Web3, and security meet.</b><br/>
-  From catching scam APKs before they're opened, to on-chain escrow that keeps farmers away from loan sharks,<br/>
-  to AI that cites its sources or stays silent. <b>15 projects · 12 live · 4 hackathons.</b>
+  <b>Hello, I'm Ali 👋</b><br/>
+  A full-stack builder from Jakarta who ships where AI, Web3, and security meet.<br/>
+  I build tools that catch scam APKs before they're opened, on-chain escrow that keeps farmers away from loan sharks,
+  and AI that cites its sources or stays silent. <b>15 projects · 12 live · 4 hackathons, and counting.</b>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
