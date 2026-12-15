@@ -11,8 +11,6 @@
 
 </div>
 
-### `01` &nbsp;~/stack
-
 <p align="center">
 <img src="https://img.shields.io/badge/-TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
 <img src="https://img.shields.io/badge/-Python-0d1117?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
@@ -42,9 +40,15 @@
 <img src="https://img.shields.io/badge/-Vercel-0d1117?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
 </p>
 
+<p align="center">
+  <b>Full-stack builder from Jakarta, shipping where AI, Web3, and security meet.</b><br/>
+  From catching scam APKs before they're opened, to on-chain escrow that keeps farmers away from loan sharks,<br/>
+  to AI that cites its sources or stays silent. <b>15 projects · 12 live · 4 hackathons.</b>
+</p>
+
 <img src="assets/divider.svg" width="100%" alt="" />
 
-### `02` &nbsp;~/cyber_defense
+### `01` &nbsp;~/cyber_defense
 
 | | Project | What it does | Stack |
 |---|---|---|---|
@@ -54,7 +58,7 @@
 | 🦉 | **[OWL](https://github.com/MrPrinceAli/OWL)**<br/>[`live ↗`](https://owl-id.vercel.app) | On-Device Watch Layer: an air-gapped device-risk gate for military units. Six telemetry signals are correlated into a 0–100 score that drives the access decision | `Python` `Kotlin` `TypeScript` `Docker` |
 | 🖤 | **[Blackchat](https://github.com/MrPrinceAli/blackchat)**<br/>[`live ↗`](https://blackchat-id.vercel.app) | End-to-end encrypted 1:1 chat: messages vanish after reading, accounts expire in 72 hours, and the server only ever sees ciphertext | `Svelte 5` `CF Workers` `libsodium` |
 
-### `03` &nbsp;~/web3_real_world
+### `02` &nbsp;~/web3_real_world
 
 | | Project | What it does | Stack |
 |---|---|---|---|
@@ -63,7 +67,7 @@
 | 🌳 | **[zkanopy](https://github.com/MrPrinceAli/zkanopy)** | Zero-knowledge deforestation-free proofs (EUDR) for smallholder farmers | `Circom` `Groth16` `Solidity` `Base` |
 | 🤝 | **[Himpun](https://github.com/MrPrinceAli/himpun)**<br/>[`live ↗`](https://himpun.vercel.app) | Transparent fundraising on Ethereum: every withdrawal must be approved by donors through an on-chain vote | `Solidity` `Hardhat` `Next.js` |
 
-### `04` &nbsp;~/applied_ai
+### `03` &nbsp;~/applied_ai
 
 | | Project | What it does | Stack |
 |---|---|---|---|
@@ -71,7 +75,7 @@
 | 📰 | **Jejak Blockchain** 🔒<br/>[`live ↗`](https://jejakblockchain.vercel.app) | AI editorial studio for a blockchain news brand: sourcing, writing, rendering branded posts and carousels, and publishing to Instagram | `Next.js` `Supabase` `IG Graph API` |
 | 📝 | **Exam Readiness** 🔒 | Multiple-choice practice platform that turns uploaded PDFs into question banks, with practice and exam modes and a 3D classroom landing page | `Next.js 16` `Tailwind 4` `Motion` |
 
-### `05` &nbsp;~/community_and_smart_city
+### `04` &nbsp;~/community_and_smart_city
 
 | | Project | What it does | Stack |
 |---|---|---|---|
@@ -83,7 +87,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-### `06` &nbsp;~/hackathons
+### `05` &nbsp;~/hackathons
 
 | Event | Build | Track |
 |---|---|---|
@@ -94,7 +98,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-### `07` &nbsp;~/telemetry
+### `06` &nbsp;~/telemetry
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrPrinceAli&show_icons=true&hide_rank=true&count_private=true&bg_color=0a0e14&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9&border_color=1f2a37&custom_title=%3E_%20git%20log%20--stats" alt="GitHub stats" />
