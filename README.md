@@ -9,63 +9,9 @@
   <img src="https://img.shields.io/badge/status-open_to_collab-0d1117?style=flat-square&labelColor=0d1117&color=00ff9c" alt="open to collaboration" />
 </p>
 
-<img src="assets/terminal.svg" width="100%" alt="ali@jakarta:~$ whoami — full-stack builder, AI × Web3 × cyber defense, Jakarta. Focus: cyber defense, web3, applied AI. 15 projects, 12 live demos, 4 hackathons." />
-
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
-
-### `01` &nbsp;~/cyber_defense
-
-| | Project | What it does | Stack |
-|---|---|---|---|
-| 🛡️ | **[CSAIS](https://github.com/MrPrinceAli/CSAIS)**<br/>[`live ↗`](https://csais.vercel.app) | Cyber Social Attack Intelligence System: a news pipeline for cyber attacks, four-stage verification (machine, public, institution, official record), a Merkle ledger, and an Indonesia literacy map with AI advice per province | `Python` `Next.js` `Turso` `Solidity` |
-| 👁️ | **[Kheronyx](https://github.com/MrPrinceAli/Kheronyx)**<br/>[`live ↗`](https://kheronyx.vercel.app) | Static file intelligence that unmasks scam APKs, malicious EXEs, and weaponized PDFs **without running them**, then explains the risk in plain Indonesian. 0/19 false alarms on F-Droid apps | `Next.js 16` `Supabase` `VirusTotal` `abuse.ch` |
-| 🔎 | **[CidukDewa](https://github.com/MrPrinceAli/cidukdewa)**<br/>[`live ↗`](https://cidukdewa.vercel.app) | OSINT and CTI platform that finds, safely inspects, verifies, and builds evidence reports on suspected illegal websites, with a human in the loop | `Next.js` `FastAPI` `Playwright` `Rust/Axum` |
-| 🦉 | **[OWL](https://github.com/MrPrinceAli/OWL)**<br/>[`live ↗`](https://owl-id.vercel.app) | On-Device Watch Layer: an air-gapped device-risk gate for military units. Six telemetry signals are correlated into a 0–100 score that drives the access decision | `Python` `Kotlin` `TypeScript` `Docker` |
-| 🖤 | **[Blackchat](https://github.com/MrPrinceAli/blackchat)**<br/>[`live ↗`](https://blackchat-id.vercel.app) | End-to-end encrypted 1:1 chat: messages vanish after reading, accounts expire in 72 hours, and the server only ever sees ciphertext | `Svelte 5` `CF Workers` `libsodium` |
-
-### `02` &nbsp;~/web3_real_world
-
-| | Project | What it does | Stack |
-|---|---|---|---|
-| 🌾 | **[BagiPanen](https://github.com/MrPrinceAli/bagipanen)**<br/>[`live ↗`](https://bagipanen.vercel.app) | Planting capital for farmers without loan sharks: per-season escrow, two-key disbursement (ERC-8004 AI agent + cooperative), automatic profit sharing, and an on-chain farmer record | `Solidity` `Foundry` `Next.js` `BNB Chain` |
-| 🪪 | **[Proven-ID](https://github.com/MrPrinceAli/proven)**<br/>[`live ↗`](https://proven-id.vercel.app) | Verified professional identity: W3C Verifiable Credentials signed by issuers and anchored on BNB Smart Chain, with zero personal data on-chain | `TypeScript` `Fastify` `Prisma` `Solidity` |
-| 🌳 | **[zkanopy](https://github.com/MrPrinceAli/zkanopy)** | Zero-knowledge deforestation-free proofs (EUDR) for smallholder farmers | `Circom` `Groth16` `Solidity` `Base` |
-| 🤝 | **[Himpun](https://github.com/MrPrinceAli/himpun)**<br/>[`live ↗`](https://himpun.vercel.app) | Transparent fundraising on Ethereum: every withdrawal must be approved by donors through an on-chain vote | `Solidity` `Hardhat` `Next.js` |
-
-### `03` &nbsp;~/applied_ai
-
-| | Project | What it does | Stack |
-|---|---|---|---|
-| ⚖️ | **SosioCheck** 🔒<br/>[`live ↗`](https://sosiocheck.vercel.app) | First-pass digital legal risk analysis in Indonesian. Answers cite only admin-approved legal PDFs down to the page, and the AI withholds a conclusion when no source backs it | `Next.js` `Supabase` `Postgres FTS` |
-| 📰 | **Jejak Blockchain** 🔒<br/>[`live ↗`](https://jejakblockchain.vercel.app) | AI editorial studio for a blockchain news brand: sourcing, writing, rendering branded posts and carousels, and publishing to Instagram | `Next.js` `Supabase` `IG Graph API` |
-| 📝 | **Exam Readiness** 🔒 | Multiple-choice practice platform that turns uploaded PDFs into question banks, with practice and exam modes and a 3D classroom landing page | `Next.js 16` `Tailwind 4` `Motion` |
-
-### `04` &nbsp;~/community_and_smart_city
-
-| | Project | What it does | Stack |
-|---|---|---|---|
-| 🏠 | **[RumahKita · Griya Aksa](https://github.com/MrPrinceAli/rumahkita)** | Security command center simulation for a housing cluster: in-browser YOLO CCTV detection (falls, fire, smoke, floods), BMKG alerts, and an AI incident assistant | `JavaScript` `ONNX Web` `YOLO` `Vercel Fn` |
-| 🏍️ | **Cipeli Pam Pam** 🔒<br/>[`live ↗`](https://cipeli.vercel.app) | Motorcycle community site with a scroll-driven scrambler teardown, a 3D weather and BMKG earthquake map, and a multiplayer motocross game | `Vanilla JS` `MapLibre GL` `hls.js` `WebGL` |
-| 🎾 | **[Sanapati Tenis](https://github.com/MrPrinceAli/sanapati-tenis)**<br/>[`live ↗`](https://sanapati-tenis.vercel.app) | Tennis community platform: court booking, matchmaking, tournaments, and player profiles | `Next.js 15` `TypeScript` `SQLite` |
-
-<sub>🔒 closed source · live demo available</sub>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-### `05` &nbsp;~/hackathons
-
-| Event | Build | Track |
-|---|---|---|
-| **Kartika Cyber Hackathon 2026** · PUSSIBERAD × CODEPOLITAN | 🦉 OWL | Defensive Shield · Core Infra |
-| **Hackathon Berantas Web Ilegal** | 🔎 CidukDewa | OSINT & cyber threat intelligence |
-| **IEEE ClimateChain 2026** | 🌳 zkanopy | Zero-knowledge climate compliance |
-| **BTN Housingpreneur Batch 3** | 🏠 RumahKita | Smart housing security |
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-### `06` &nbsp;~/stack
+### `01` &nbsp;~/stack
 
 <div align="center">
 
@@ -105,6 +51,56 @@
 </p>
 
 </div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+### `02` &nbsp;~/cyber_defense
+
+| | Project | What it does | Stack |
+|---|---|---|---|
+| 🛡️ | **[CSAIS](https://github.com/MrPrinceAli/CSAIS)**<br/>[`live ↗`](https://csais.vercel.app) | Cyber Social Attack Intelligence System: a news pipeline for cyber attacks, four-stage verification (machine, public, institution, official record), a Merkle ledger, and an Indonesia literacy map with AI advice per province | `Python` `Next.js` `Turso` `Solidity` |
+| 👁️ | **[Kheronyx](https://github.com/MrPrinceAli/Kheronyx)**<br/>[`live ↗`](https://kheronyx.vercel.app) | Static file intelligence that unmasks scam APKs, malicious EXEs, and weaponized PDFs **without running them**, then explains the risk in plain Indonesian. 0/19 false alarms on F-Droid apps | `Next.js 16` `Supabase` `VirusTotal` `abuse.ch` |
+| 🔎 | **[CidukDewa](https://github.com/MrPrinceAli/cidukdewa)**<br/>[`live ↗`](https://cidukdewa.vercel.app) | OSINT and CTI platform that finds, safely inspects, verifies, and builds evidence reports on suspected illegal websites, with a human in the loop | `Next.js` `FastAPI` `Playwright` `Rust/Axum` |
+| 🦉 | **[OWL](https://github.com/MrPrinceAli/OWL)**<br/>[`live ↗`](https://owl-id.vercel.app) | On-Device Watch Layer: an air-gapped device-risk gate for military units. Six telemetry signals are correlated into a 0–100 score that drives the access decision | `Python` `Kotlin` `TypeScript` `Docker` |
+| 🖤 | **[Blackchat](https://github.com/MrPrinceAli/blackchat)**<br/>[`live ↗`](https://blackchat-id.vercel.app) | End-to-end encrypted 1:1 chat: messages vanish after reading, accounts expire in 72 hours, and the server only ever sees ciphertext | `Svelte 5` `CF Workers` `libsodium` |
+
+### `03` &nbsp;~/web3_real_world
+
+| | Project | What it does | Stack |
+|---|---|---|---|
+| 🌾 | **[BagiPanen](https://github.com/MrPrinceAli/bagipanen)**<br/>[`live ↗`](https://bagipanen.vercel.app) | Planting capital for farmers without loan sharks: per-season escrow, two-key disbursement (ERC-8004 AI agent + cooperative), automatic profit sharing, and an on-chain farmer record | `Solidity` `Foundry` `Next.js` `BNB Chain` |
+| 🪪 | **[Proven-ID](https://github.com/MrPrinceAli/proven)**<br/>[`live ↗`](https://proven-id.vercel.app) | Verified professional identity: W3C Verifiable Credentials signed by issuers and anchored on BNB Smart Chain, with zero personal data on-chain | `TypeScript` `Fastify` `Prisma` `Solidity` |
+| 🌳 | **[zkanopy](https://github.com/MrPrinceAli/zkanopy)** | Zero-knowledge deforestation-free proofs (EUDR) for smallholder farmers | `Circom` `Groth16` `Solidity` `Base` |
+| 🤝 | **[Himpun](https://github.com/MrPrinceAli/himpun)**<br/>[`live ↗`](https://himpun.vercel.app) | Transparent fundraising on Ethereum: every withdrawal must be approved by donors through an on-chain vote | `Solidity` `Hardhat` `Next.js` |
+
+### `04` &nbsp;~/applied_ai
+
+| | Project | What it does | Stack |
+|---|---|---|---|
+| ⚖️ | **SosioCheck** 🔒<br/>[`live ↗`](https://sosiocheck.vercel.app) | First-pass digital legal risk analysis in Indonesian. Answers cite only admin-approved legal PDFs down to the page, and the AI withholds a conclusion when no source backs it | `Next.js` `Supabase` `Postgres FTS` |
+| 📰 | **Jejak Blockchain** 🔒<br/>[`live ↗`](https://jejakblockchain.vercel.app) | AI editorial studio for a blockchain news brand: sourcing, writing, rendering branded posts and carousels, and publishing to Instagram | `Next.js` `Supabase` `IG Graph API` |
+| 📝 | **Exam Readiness** 🔒 | Multiple-choice practice platform that turns uploaded PDFs into question banks, with practice and exam modes and a 3D classroom landing page | `Next.js 16` `Tailwind 4` `Motion` |
+
+### `05` &nbsp;~/community_and_smart_city
+
+| | Project | What it does | Stack |
+|---|---|---|---|
+| 🏠 | **[RumahKita · Griya Aksa](https://github.com/MrPrinceAli/rumahkita)** | Security command center simulation for a housing cluster: in-browser YOLO CCTV detection (falls, fire, smoke, floods), BMKG alerts, and an AI incident assistant | `JavaScript` `ONNX Web` `YOLO` `Vercel Fn` |
+| 🏍️ | **Cipeli Pam Pam** 🔒<br/>[`live ↗`](https://cipeli.vercel.app) | Motorcycle community site with a scroll-driven scrambler teardown, a 3D weather and BMKG earthquake map, and a multiplayer motocross game | `Vanilla JS` `MapLibre GL` `hls.js` `WebGL` |
+| 🎾 | **[Sanapati Tenis](https://github.com/MrPrinceAli/sanapati-tenis)**<br/>[`live ↗`](https://sanapati-tenis.vercel.app) | Tennis community platform: court booking, matchmaking, tournaments, and player profiles | `Next.js 15` `TypeScript` `SQLite` |
+
+<sub>🔒 closed source · live demo available</sub>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+### `06` &nbsp;~/hackathons
+
+| Event | Build | Track |
+|---|---|---|
+| **Kartika Cyber Hackathon 2026** · PUSSIBERAD × CODEPOLITAN | 🦉 OWL | Defensive Shield · Core Infra |
+| **Hackathon Berantas Web Ilegal** | 🔎 CidukDewa | OSINT & cyber threat intelligence |
+| **IEEE ClimateChain 2026** | 🌳 zkanopy | Zero-knowledge climate compliance |
+| **BTN Housingpreneur Batch 3** | 🏠 RumahKita | Smart housing security |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
