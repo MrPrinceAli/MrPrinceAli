@@ -3,10 +3,10 @@
 <img src="assets/header.svg" width="100%" alt="MrPrinceAli: AI × Blockchain × Cyber Intelligence" />
 
 <p>
-  <a href="https://princeali.tech"><img src="https://img.shields.io/badge/portfolio-princeali.tech-0d1117?style=flat-square&logo=googlechrome&logoColor=00e5ff&labelColor=0d1117&color=00e5ff" alt="portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=MrPrinceAli&color=3b82f6&style=flat-square&label=profile+views" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/MrPrinceAli?style=flat-square&logo=github&logoColor=ff7a18&labelColor=0d1117&color=ff7a18&label=followers" alt="followers" />
-  <img src="https://img.shields.io/badge/status-open_to_collab-0d1117?style=flat-square&labelColor=0d1117&color=00ff9c" alt="open to collaboration" />
+  <a href="https://princeali.tech"><img src="https://img.shields.io/badge/portfolio-princeali.tech-0d1117?style=flat-square&logo=googlechrome&logoColor=00d4ff&labelColor=0d1117&color=00d4ff" alt="portfolio" /></a>
+  <img src="https://komarev.com/ghpvc/?username=MrPrinceAli&color=2f7bff&style=flat-square&label=profile+views" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/MrPrinceAli?style=flat-square&logo=github&logoColor=ff2a2a&labelColor=0d1117&color=ff2a2a&label=followers" alt="followers" />
+  <img src="https://img.shields.io/badge/status-open_to_collab-0d1117?style=flat-square&labelColor=0d1117&color=e6f7ff" alt="open to collaboration" />
 </p>
 
 </div>
@@ -104,10 +104,10 @@
 ### `06` &nbsp;~/telemetry
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrPrinceAli&show_icons=true&hide_rank=true&count_private=true&bg_color=0a0e14&title_color=00e5ff&icon_color=ffc53d&text_color=c9d1d9&border_color=1f2a37&custom_title=%3E_%20git%20log%20--stats" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrPrinceAli&layout=compact&langs_count=8&bg_color=0a0e14&title_color=ff7a18&text_color=c9d1d9&border_color=1f2a37&custom_title=%3E_%20top%20languages" alt="top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrPrinceAli&show_icons=true&hide_rank=true&count_private=true&bg_color=0a0e14&title_color=00d4ff&icon_color=ff2a2a&text_color=c9d1d9&border_color=1f2a37&custom_title=%3E_%20git%20log%20--stats" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrPrinceAli&layout=compact&langs_count=8&bg_color=0a0e14&title_color=2f7bff&text_color=c9d1d9&border_color=1f2a37&custom_title=%3E_%20top%20languages" alt="top languages" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=MrPrinceAli&background=0a0e14&border=1f2a37&stroke=1f2a37&ring=3b82f6&fire=ff7a18&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00e5ff&sideLabels=c9d1d9&dates=6b7a8c" alt="contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=MrPrinceAli&background=0a0e14&border=1f2a37&stroke=1f2a37&ring=00d4ff&fire=ff2a2a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00d4ff&sideLabels=c9d1d9&dates=6b7a8c" alt="contribution streak" />
   <br /><br />
   <img src="https://raw.githubusercontent.com/MrPrinceAli/MrPrinceAli/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" width="100%" />
 </div>
