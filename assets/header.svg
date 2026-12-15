@@ -1,39 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" font-family="'JetBrains Mono','SFMono-Regular','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="MrPrinceAli: AI x Blockchain x Cyber Intelligence">
 <defs>
   <clipPath id="c"><rect width="1200" height="320" rx="16"/></clipPath>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05080c"/><stop offset="1" stop-color="#0b1424"/></linearGradient>
-  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#00ff9c" stroke-opacity=".07"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06070f"/><stop offset=".55" stop-color="#0b0f1f"/><stop offset="1" stop-color="#140a22"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a78bfa" stroke-opacity=".07"/></pattern>
   <pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.2" fill="#000" opacity=".28"/></pattern>
-  <radialGradient id="glow" cx=".5" cy=".5" r=".55"><stop offset="0" stop-color="#00ff9c" stop-opacity=".18"/><stop offset="1" stop-color="#00ff9c" stop-opacity="0"/></radialGradient>
-  <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00ff9c" stop-opacity="0"/><stop offset=".5" stop-color="#00ff9c" stop-opacity=".12"/><stop offset="1" stop-color="#00ff9c" stop-opacity="0"/></linearGradient>
-  <filter id="blur" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+  <radialGradient id="gl1" cx=".22" cy=".55" r=".5"><stop offset="0" stop-color="#00e5ff" stop-opacity=".16"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gl2" cx=".8" cy=".45" r=".5"><stop offset="0" stop-color="#ff4fd8" stop-opacity=".14"/><stop offset="1" stop-color="#ff4fd8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#00e5ff"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#ff4fd8"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-.25 0;.25 0;-.25 0" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+  <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e5ff" stop-opacity="0"/><stop offset=".5" stop-color="#00e5ff" stop-opacity=".10"/><stop offset="1" stop-color="#00e5ff" stop-opacity="0"/></linearGradient>
+  <filter id="blur" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="10"/></filter>
 </defs>
 <g clip-path="url(#c)">
   <rect width="1200" height="320" fill="url(#bg)"/>
   <rect width="1200" height="320" fill="url(#grid)"/>
-  <rect width="1200" height="320" fill="url(#glow)"/>
+  <rect width="1200" height="320" fill="url(#gl1)"/>
+  <rect width="1200" height="320" fill="url(#gl2)"/>
   <rect y="-90" width="1200" height="90" fill="url(#scan)"><animate attributeName="y" values="-90;320" dur="5s" repeatCount="indefinite"/></rect>
 
-  <g stroke="#00ff9c" stroke-width="2.5" fill="none" stroke-linecap="square">
-    <path d="M26 58V26H58"/><path d="M1142 26H1174V58"/><path d="M26 262V294H58"/><path d="M1174 262V294H1142"/>
+  <g stroke-width="2.5" fill="none" stroke-linecap="square">
+    <path d="M26 58V26H58" stroke="#00e5ff"/><path d="M1142 26H1174V58" stroke="#ff4fd8"/>
+    <path d="M26 262V294H58" stroke="#00ff9c"/><path d="M1174 262V294H1142" stroke="#f0b90b"/>
   </g>
 
-  <text x="54" y="64" font-size="15" fill="#6b7a8c"><tspan fill="#00ff9c">root@mrprinceali</tspan>:<tspan fill="#00e5ff">~</tspan># ./init --profile</text>
-  <text x="1146" y="64" font-size="15" fill="#6b7a8c" text-anchor="end">[ <tspan fill="#00ff9c">&#9679;<animate attributeName="opacity" values="1;.15;1" dur="1.4s" repeatCount="indefinite"/></tspan> ONLINE ]</text>
+  <text x="54" y="64" font-size="15" fill="#7d8aa0"><tspan fill="#00ff9c">root</tspan><tspan fill="#7d8aa0">@</tspan><tspan fill="#a78bfa">mrprinceali</tspan>:<tspan fill="#00e5ff">~</tspan># ./init --profile</text>
+  <text x="1146" y="64" font-size="15" fill="#7d8aa0" text-anchor="end">[ <tspan fill="#00ff9c">&#9679;<animate attributeName="opacity" values="1;.15;1" dur="1.4s" repeatCount="indefinite"/></tspan> <tspan fill="#00ff9c">ONLINE</tspan> ]</text>
 
   <g font-size="88" font-weight="800" text-anchor="middle" letter-spacing="3">
-    <text x="600" y="176" fill="#00ff9c" opacity=".55" filter="url(#blur)">MrPrinceAli</text>
-    <text x="600" y="176" fill="#ff2bd6" opacity=".75">MrPrinceAli
+    <text x="600" y="176" fill="url(#title)" opacity=".75" filter="url(#blur)">MrPrinceAli</text>
+    <text x="600" y="176" fill="#ff4fd8" opacity=".7">MrPrinceAli
       <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-6 2;4 -2;-3 0;0 0;0 0" keyTimes="0;.80;.83;.86;.89;.92;1" dur="3.6s" repeatCount="indefinite"/></text>
-    <text x="600" y="176" fill="#00e5ff" opacity=".75">MrPrinceAli
+    <text x="600" y="176" fill="#00e5ff" opacity=".7">MrPrinceAli
       <animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 -2;-4 2;3 0;0 0;0 0" keyTimes="0;.80;.83;.86;.89;.92;1" dur="3.6s" repeatCount="indefinite"/></text>
-    <text x="600" y="176" fill="#effff8">MrPrinceAli</text>
+    <text x="600" y="176" fill="url(#title)">MrPrinceAli</text>
   </g>
 
-  <text x="600" y="224" font-size="19" fill="#00ff9c" text-anchor="middle" letter-spacing="6">AI &#215; BLOCKCHAIN &#215; CYBER INTELLIGENCE</text>
-  <text x="600" y="262" font-size="15" fill="#6b7a8c" text-anchor="middle">// full-stack builder &#183; jakarta, indonesia &#183; shipping since the first commit<tspan fill="#00ff9c"> &#9612;<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+  <text x="600" y="224" font-size="19" text-anchor="middle" letter-spacing="6"><tspan fill="#00e5ff">AI</tspan><tspan fill="#7d8aa0"> &#215; </tspan><tspan fill="#f0b90b">BLOCKCHAIN</tspan><tspan fill="#7d8aa0"> &#215; </tspan><tspan fill="#00ff9c">CYBER INTELLIGENCE</tspan></text>
+  <text x="600" y="262" font-size="15" fill="#7d8aa0" text-anchor="middle">// full-stack builder &#183; jakarta, indonesia &#183; <tspan fill="#a78bfa">princeali.tech</tspan><tspan fill="#ff4fd8"> &#9612;<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/></tspan></text>
 
   <rect width="1200" height="320" fill="url(#crt)"/>
 </g>
-<rect x=".75" y=".75" width="1198.5" height="318.5" rx="15.5" fill="none" stroke="#1f2a37" stroke-width="1.5"/>
+<rect x=".75" y=".75" width="1198.5" height="318.5" rx="15.5" fill="none" stroke="url(#frame)" stroke-opacity=".45" stroke-width="1.5"/>
 </svg>
