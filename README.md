@@ -44,7 +44,8 @@
   <b>Hello, I'm Ali 👋</b><br/>
   A full-stack builder from Jakarta who ships where AI, Web3, and security meet.<br/>
   I build tools that catch scam APKs before they're opened, on-chain escrow that keeps farmers away from loan sharks,
-  and AI that cites its sources or stays silent. <b>15 projects · 12 live · 4 hackathons, and counting.</b>
+  and AI that cites its sources or stays silent. <b>15 projects · 12 live · 5 hackathons, and counting.</b><br/>
+  🏆 <b>Grand Champion, Indonesia Web3 Hackathon 2026</b> with BagiPanen.
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -63,7 +64,7 @@
 
 | | Project | What it does | Stack |
 |---|---|---|---|
-| 🌾 | **[BagiPanen](https://github.com/MrPrinceAli/bagipanen)**<br/>[`live ↗`](https://bagipanen.vercel.app) | Planting capital for farmers without loan sharks: per-season escrow, two-key disbursement (ERC-8004 AI agent + cooperative), automatic profit sharing, and an on-chain farmer record | `Solidity` `Foundry` `Next.js` `BNB Chain` |
+| 🌾 | **[BagiPanen](https://github.com/MrPrinceAli/bagipanen)**<br/><img src="https://img.shields.io/badge/%F0%9F%8F%86_Grand_Champion-f0b90b?style=flat-square" alt="Grand Champion" /><br/>[`live ↗`](https://bagipanen.vercel.app) | Planting capital for farmers without loan sharks: per-season escrow, two-key disbursement (ERC-8004 AI agent + cooperative), automatic profit sharing, and an on-chain farmer record | `Solidity` `Foundry` `Next.js` `BNB Chain` |
 | 🪪 | **[Proven-ID](https://github.com/MrPrinceAli/proven)**<br/>[`live ↗`](https://proven-id.vercel.app) | Verified professional identity: W3C Verifiable Credentials signed by issuers and anchored on BNB Smart Chain, with zero personal data on-chain | `TypeScript` `Fastify` `Prisma` `Solidity` |
 | 🌳 | **[zkanopy](https://github.com/MrPrinceAli/zkanopy)** | Zero-knowledge deforestation-free proofs (EUDR) for smallholder farmers | `Circom` `Groth16` `Solidity` `Base` |
 | 🤝 | **[Himpun](https://github.com/MrPrinceAli/himpun)**<br/>[`live ↗`](https://himpun.vercel.app) | Transparent fundraising on Ethereum: every withdrawal must be approved by donors through an on-chain vote | `Solidity` `Hardhat` `Next.js` |
@@ -92,6 +93,7 @@
 
 | Event | Build | Track |
 |---|---|---|
+| 🏆 **Indonesia Web3 Hackathon 2026** · Coinvestasi × Binance Academy × BNB Chain | 🌾 BagiPanen | 🥇 **Grand Champion** (top of 228 entries) |
 | **Kartika Cyber Hackathon 2026** · PUSSIBERAD × CODEPOLITAN | 🦉 OWL | Defensive Shield · Core Infra |
 | **Hackathon Berantas Web Ilegal** | 🔎 CidukDewa | OSINT & cyber threat intelligence |
 | **IEEE ClimateChain 2026** | 🌳 zkanopy | Zero-knowledge climate compliance |
