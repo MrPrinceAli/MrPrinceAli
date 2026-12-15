@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 456" width="1200" height="456" font-family="'JetBrains Mono','SFMono-Regular','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="17" role="img" aria-label="Terminal: whoami, focus areas and shipped stats">
+<defs>
+  <pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.2" fill="#000" opacity=".22"/></pattern>
+  <radialGradient id="glow" cx=".2" cy=".1" r=".9"><stop offset="0" stop-color="#00ff9c" stop-opacity=".07"/><stop offset="1" stop-color="#00ff9c" stop-opacity="0"/></radialGradient>
+  <clipPath id="win"><rect width="1200" height="456" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#win)">
+  <rect width="1200" height="456" fill="#0a0e14"/>
+  <rect width="1200" height="456" fill="url(#glow)"/>
+  <rect width="1200" height="44" fill="#0f1620"/>
+  <path d="M0 44H1200" stroke="#1f2a37"/>
+  <circle cx="26" cy="22" r="6.5" fill="#ff5f57"/><circle cx="48" cy="22" r="6.5" fill="#febc2e"/><circle cx="70" cy="22" r="6.5" fill="#28c840"/>
+  <text x="600" y="27" font-size="14" fill="#6b7a8c" text-anchor="middle">ali@jakarta: ~ &#8212; zsh &#8212; 120&#215;14</text>
+  <clipPath id="k0"><rect x="0" y="68" width="188" height="34"><animate attributeName="width" from="188" to="1200" begin="0.65s" dur="0.9s" fill="freeze"/></rect></clipPath>
+<g opacity="0" clip-path="url(#k0)"><set attributeName="opacity" to="1" begin="0.40s" fill="freeze"/><text x="34" y="92" xml:space="preserve"><tspan fill="#00ff9c">ali@jakarta</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><tspan fill="#ffffff">whoami</tspan></text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="1.75s" fill="freeze"/><text x="34" y="122" xml:space="preserve"><tspan fill="#c9d1d9">Ali &#8212; full-stack builder &#183; AI &#215; Web3 &#215; cyber defense &#183; Jakarta, ID &#127470;&#127465;</tspan></text></g>
+<clipPath id="k3"><rect x="0" y="158" width="188" height="34"><animate attributeName="width" from="188" to="1200" begin="2.25s" dur="0.9s" fill="freeze"/></rect></clipPath>
+<g opacity="0" clip-path="url(#k3)"><set attributeName="opacity" to="1" begin="2.00s" fill="freeze"/><text x="34" y="182" xml:space="preserve"><tspan fill="#00ff9c">ali@jakarta</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><tspan fill="#ffffff">cat ./focus.txt</tspan></text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="3.35s" fill="freeze"/><text x="34" y="212" xml:space="preserve"><tspan fill="#00ff9c">[+]</tspan> <tspan fill="#00e5ff">cyber_defense </tspan><tspan fill="#c9d1d9"> threat intel &#183; static malware triage &#183; OSINT &#183; device-risk scoring</tspan></text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="3.60s" fill="freeze"/><text x="34" y="242" xml:space="preserve"><tspan fill="#00ff9c">[+]</tspan> <tspan fill="#00e5ff">web3          </tspan><tspan fill="#c9d1d9"> on-chain escrow &#183; verifiable credentials &#183; zk proofs &#183; ERC-8004 agents</tspan></text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="3.85s" fill="freeze"/><text x="34" y="272" xml:space="preserve"><tspan fill="#00ff9c">[+]</tspan> <tspan fill="#00e5ff">applied_ai    </tspan><tspan fill="#c9d1d9"> cited answers &#183; editorial pipelines &#183; in-browser computer vision</tspan></text></g>
+<clipPath id="k8"><rect x="0" y="308" width="188" height="34"><animate attributeName="width" from="188" to="1200" begin="4.35s" dur="0.9s" fill="freeze"/></rect></clipPath>
+<g opacity="0" clip-path="url(#k8)"><set attributeName="opacity" to="1" begin="4.10s" fill="freeze"/><text x="34" y="332" xml:space="preserve"><tspan fill="#00ff9c">ali@jakarta</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><tspan fill="#ffffff">./stats --shipped</tspan></text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="5.45s" fill="freeze"/><text x="34" y="362" xml:space="preserve"><tspan fill="#6b7a8c">projects</tspan><tspan fill="#00ff9c">=</tspan><tspan fill="#ffffff">15</tspan>   <tspan fill="#6b7a8c">live_demos</tspan><tspan fill="#00ff9c">=</tspan><tspan fill="#ffffff">12</tspan>   <tspan fill="#6b7a8c">hackathons</tspan><tspan fill="#00ff9c">=</tspan><tspan fill="#ffffff">4</tspan>   <tspan fill="#6b7a8c">coffee</tspan><tspan fill="#00ff9c">=</tspan><tspan fill="#ffffff">&#8734;</tspan>   </text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="5.70s" fill="freeze"/><text x="34" y="422" xml:space="preserve"><tspan fill="#00ff9c">ali@jakarta</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#00e5ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><tspan fill="#00ff9c">&#9612;<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" begin="5.70s" repeatCount="indefinite"/></tspan></text></g>
+  <rect width="1200" height="456" fill="url(#crt)"/>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="454.5" rx="13.5" fill="none" stroke="#1f2a37" stroke-width="1.5"/>
+</svg>
